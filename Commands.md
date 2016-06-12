@@ -25,7 +25,7 @@ Ex: /mute XxDeathMatch24xX Spamming
 Ex: /ban XxDeathMatch24xX Advertising.                                            
 
 **Clearing** chat is when a player is advertising a server.                                                  
-`/chc c` or `/chatcontrol clear`
+`/chat c` or `/chat clear`
 
 **Fly is used to spectate players only.**                                                            
 `/fly`
@@ -46,6 +46,6 @@ Ex: ![](http://i.gyazo.com/3aad93dd0a7e6ff0c49fcd69eca91ed2.png)
 *The Head-Mod has access to /unban a wrongfully accused player.* 
 
 **Locking** chat is when there is constant spamming in chat or for an important announcement.                                                  
-`/chc l` or `/chatcontrol lock`
+`/chat disable` or `/chat enable`
 
 
